@@ -2,6 +2,7 @@
 ### 1. [hello world](01/main.c)
 ### 2. [tipos de dados](02/main.c)
 ### 3. [condicional e loops](03/main.c)
+### 3. [inputs](04/main.c)
 
 # Builds:
 `gcc [flags] arquivo_fonte.c -o <nome_do_executavel>` <br>
@@ -28,7 +29,7 @@
     2. altualiza o terminal, msys2 : pacman -Syu
     3. instla o gcc no msys2 : pacman -S mingw-w64-ucrt-x86_64-gcc
     4. add ao path do win C:\msys64\ucrt64\bin <br>
-        - __renecia todos os terminais, o code conta__ 
+        - __renecia todos os terminais, o vscode "conta" como terminal.__ 
 
 <br><br>
 # Docs:

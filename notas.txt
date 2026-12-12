@@ -26,7 +26,7 @@ compilador for c in win:
     4 -  add path of win C:\msys64\ucrt64\bin
 
 
-command run -> gcc -Wall -Wextra -Werror .\main.c -o <name>
+command run/build -> gcc -Wall -Wextra -Werror .\main.c -o app.exe  ;.\app.exe
 
 
 
