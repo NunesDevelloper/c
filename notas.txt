@@ -27,3 +27,9 @@ compilador for c in win:
 
 
 command run -> gcc -Wall -Wextra -Werror .\main.c -o <name>
+
+
+
+dell olds build(windwos):
+    cmd -> del /s /q *.exe
+    poweshell -> Get-ChildItem * -Include *.exe -Recurse | Remove-Item
