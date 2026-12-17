@@ -2,8 +2,9 @@
 ### 1. [hello world](01/main.c)
 ### 2. [tipos de dados](02/main.c)
 ### 3. [condicional e loops](03/main.c)
-### 3. [inputs](04/main.c)
-### 4. [ponteiros e endereços de memorias](05/main.c)
+### 4. [inputs](04/main.c)
+### 5. [ponteiros e endereços de memorias](05/main.c)
+### 6. [arquivos leitura](06/main.c)
 
 # Builds:
 `gcc [flags] arquivo_fonte.c -o <nome_do_executavel>` <br>
